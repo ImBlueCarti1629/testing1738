@@ -1,0 +1,35 @@
+{
+  "pack": {
+    "id": "imbluecarti1629.kozue.mpt.v1",
+    "name": "Kozue",
+    "characters": [
+      "Kozue"
+    ],
+    "authors": [
+      "spirtowochka",
+      "NekoLaiS",
+      "McMod",
+      "Elysium Team"
+    ],
+    "kind": [
+      "Characters"
+    ],
+    "dddg2Path": "index.json",
+    "description": "Distribution rights: Elysium Team; artist: spirtowochka; character design: NekoLaiS; MPT by McMod. Converted for DDDG from supplied MPT sprite archive.",
+    "preview": [
+      "preview.png"
+    ],
+    "searchWords": [
+      "Kozue",
+      "kazyuzya",
+      "MPT",
+      "Elysium"
+    ]
+  },
+  "authors": {
+    "spirtowochka": {},
+    "NekoLaiS": {},
+    "McMod": {},
+    "Elysium Team": {}
+  }
+}

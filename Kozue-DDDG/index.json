@@ -1,0 +1,561 @@
+{
+  "$schema": "https://raw.githubusercontent.com/edave64/doki-doki-dialog-generator-pack-format/master/src/v2/schema.json",
+  "version": "2.0",
+  "packId": "imbluecarti1629.kozue.mpt.v1",
+  "packName": "Kozue",
+  "authors": [
+    "spirtowochka",
+    "NekoLaiS",
+    "McMod",
+    "Elysium Team"
+  ],
+  "packCredits": "Distribution rights: Elysium Team; artist: spirtowochka; character design: NekoLaiS; MPT by McMod. Converted for DDDG from supplied MPT sprite archive.",
+  "folder": "./",
+  "characters": [
+    {
+      "id": "imbluecarti1629.kozue.mpt",
+      "label": "Kozue",
+      "chibi": "icon.png",
+      "size": [
+        960,
+        960
+      ],
+      "heads": {
+        "base": {
+          "variants": [
+            [
+              "sprites/bases/head.png"
+            ]
+          ],
+          "previewSize": [
+            350,
+            330
+          ],
+          "previewOffset": [
+            320,
+            80
+          ]
+        }
+      },
+      "styleGroups": [
+        {
+          "id": "kozue-outfits",
+          "styleComponents": [
+            {
+              "id": "outfit",
+              "label": "Outfit",
+              "variants": {
+                "uniform": "School uniform",
+                "casual": "Casual - red",
+                "casual2": "Casual - black"
+              }
+            }
+          ],
+          "styles": [
+            {
+              "components": {
+                "outfit": "uniform"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "base"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/combined/uniform-0-0.png"
+                      ],
+                      [
+                        "sprites/combined/uniform-0-1.png"
+                      ],
+                      [
+                        "sprites/combined/uniform-0-2.png"
+                      ],
+                      [
+                        "sprites/combined/uniform-1-0.png"
+                      ],
+                      [
+                        "sprites/combined/uniform-1-1.png"
+                      ],
+                      [
+                        "sprites/combined/uniform-1-2.png"
+                      ],
+                      [
+                        "sprites/combined/uniform-2-0.png"
+                      ],
+                      [
+                        "sprites/combined/uniform-2-1.png"
+                      ],
+                      [
+                        "sprites/combined/uniform-2-2.png"
+                      ]
+                    ],
+                    "Eyes": [
+                      [
+                        "sprites/eyes/e0.png"
+                      ],
+                      [
+                        "sprites/eyes/e1.png"
+                      ],
+                      [
+                        "sprites/eyes/e2.png"
+                      ],
+                      [
+                        "sprites/eyes/e3.png"
+                      ],
+                      [
+                        "sprites/eyes/e4.png"
+                      ],
+                      [
+                        "sprites/eyes/e5.png"
+                      ]
+                    ],
+                    "Eyebrows": [
+                      [
+                        "sprites/brows/b0.png"
+                      ],
+                      [
+                        "sprites/brows/b1.png"
+                      ],
+                      [
+                        "sprites/brows/b2.png"
+                      ],
+                      [
+                        "sprites/brows/b3.png"
+                      ],
+                      [
+                        "sprites/brows/b4.png"
+                      ]
+                    ],
+                    "Blush": [
+                      [
+                        "sprites/nose/bl.png"
+                      ],
+                      [
+                        "sprites/nose/bm.png"
+                      ],
+                      [
+                        "sprites/nose/bh.png"
+                      ]
+                    ],
+                    "Sweat": [
+                      [
+                        "sprites/blank.png"
+                      ],
+                      [
+                        "sprites/nose/ds.png"
+                      ]
+                    ],
+                    "Mouth": [
+                      [
+                        "sprites/mouth/m0.png"
+                      ],
+                      [
+                        "sprites/mouth/m1.png"
+                      ],
+                      [
+                        "sprites/mouth/m2.png"
+                      ],
+                      [
+                        "sprites/mouth/m3.png"
+                      ],
+                      [
+                        "sprites/mouth/m4.png"
+                      ],
+                      [
+                        "sprites/mouth/m5.png"
+                      ],
+                      [
+                        "sprites/mouth/m6.png"
+                      ],
+                      [
+                        "sprites/mouth/m7.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "head"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Eyes"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Eyebrows"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Blush"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Sweat"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Mouth"
+                    }
+                  ],
+                  "previewSize": [
+                    430,
+                    880
+                  ],
+                  "previewOffset": [
+                    275,
+                    80
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            },
+            {
+              "components": {
+                "outfit": "casual"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "base"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/combined/S-0-0.png"
+                      ],
+                      [
+                        "sprites/combined/S-0-1.png"
+                      ],
+                      [
+                        "sprites/combined/S-0-2.png"
+                      ],
+                      [
+                        "sprites/combined/S-1-0.png"
+                      ],
+                      [
+                        "sprites/combined/S-1-1.png"
+                      ],
+                      [
+                        "sprites/combined/S-1-2.png"
+                      ],
+                      [
+                        "sprites/combined/S-2-0.png"
+                      ],
+                      [
+                        "sprites/combined/S-2-1.png"
+                      ],
+                      [
+                        "sprites/combined/S-2-2.png"
+                      ]
+                    ],
+                    "Eyes": [
+                      [
+                        "sprites/eyes/e0.png"
+                      ],
+                      [
+                        "sprites/eyes/e1.png"
+                      ],
+                      [
+                        "sprites/eyes/e2.png"
+                      ],
+                      [
+                        "sprites/eyes/e3.png"
+                      ],
+                      [
+                        "sprites/eyes/e4.png"
+                      ],
+                      [
+                        "sprites/eyes/e5.png"
+                      ]
+                    ],
+                    "Eyebrows": [
+                      [
+                        "sprites/brows/b0.png"
+                      ],
+                      [
+                        "sprites/brows/b1.png"
+                      ],
+                      [
+                        "sprites/brows/b2.png"
+                      ],
+                      [
+                        "sprites/brows/b3.png"
+                      ],
+                      [
+                        "sprites/brows/b4.png"
+                      ]
+                    ],
+                    "Blush": [
+                      [
+                        "sprites/nose/bl.png"
+                      ],
+                      [
+                        "sprites/nose/bm.png"
+                      ],
+                      [
+                        "sprites/nose/bh.png"
+                      ]
+                    ],
+                    "Sweat": [
+                      [
+                        "sprites/blank.png"
+                      ],
+                      [
+                        "sprites/nose/ds.png"
+                      ]
+                    ],
+                    "Mouth": [
+                      [
+                        "sprites/mouth/m0.png"
+                      ],
+                      [
+                        "sprites/mouth/m1.png"
+                      ],
+                      [
+                        "sprites/mouth/m2.png"
+                      ],
+                      [
+                        "sprites/mouth/m3.png"
+                      ],
+                      [
+                        "sprites/mouth/m4.png"
+                      ],
+                      [
+                        "sprites/mouth/m5.png"
+                      ],
+                      [
+                        "sprites/mouth/m6.png"
+                      ],
+                      [
+                        "sprites/mouth/m7.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "head"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Eyes"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Eyebrows"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Blush"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Sweat"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Mouth"
+                    }
+                  ],
+                  "previewSize": [
+                    430,
+                    880
+                  ],
+                  "previewOffset": [
+                    275,
+                    80
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            },
+            {
+              "components": {
+                "outfit": "casual2"
+              },
+              "poses": [
+                {
+                  "id": "standing",
+                  "compatibleHeads": [
+                    "base"
+                  ],
+                  "positions": {
+                    "Variant": [
+                      [
+                        "sprites/combined/T-0-0.png"
+                      ],
+                      [
+                        "sprites/combined/T-0-1.png"
+                      ],
+                      [
+                        "sprites/combined/T-0-2.png"
+                      ],
+                      [
+                        "sprites/combined/T-1-0.png"
+                      ],
+                      [
+                        "sprites/combined/T-1-1.png"
+                      ],
+                      [
+                        "sprites/combined/T-1-2.png"
+                      ],
+                      [
+                        "sprites/combined/T-2-0.png"
+                      ],
+                      [
+                        "sprites/combined/T-2-1.png"
+                      ],
+                      [
+                        "sprites/combined/T-2-2.png"
+                      ]
+                    ],
+                    "Eyes": [
+                      [
+                        "sprites/eyes/e0.png"
+                      ],
+                      [
+                        "sprites/eyes/e1.png"
+                      ],
+                      [
+                        "sprites/eyes/e2.png"
+                      ],
+                      [
+                        "sprites/eyes/e3.png"
+                      ],
+                      [
+                        "sprites/eyes/e4.png"
+                      ],
+                      [
+                        "sprites/eyes/e5.png"
+                      ]
+                    ],
+                    "Eyebrows": [
+                      [
+                        "sprites/brows/b0.png"
+                      ],
+                      [
+                        "sprites/brows/b1.png"
+                      ],
+                      [
+                        "sprites/brows/b2.png"
+                      ],
+                      [
+                        "sprites/brows/b3.png"
+                      ],
+                      [
+                        "sprites/brows/b4.png"
+                      ]
+                    ],
+                    "Blush": [
+                      [
+                        "sprites/nose/bl.png"
+                      ],
+                      [
+                        "sprites/nose/bm.png"
+                      ],
+                      [
+                        "sprites/nose/bh.png"
+                      ]
+                    ],
+                    "Sweat": [
+                      [
+                        "sprites/blank.png"
+                      ],
+                      [
+                        "sprites/nose/ds.png"
+                      ]
+                    ],
+                    "Mouth": [
+                      [
+                        "sprites/mouth/m0.png"
+                      ],
+                      [
+                        "sprites/mouth/m1.png"
+                      ],
+                      [
+                        "sprites/mouth/m2.png"
+                      ],
+                      [
+                        "sprites/mouth/m3.png"
+                      ],
+                      [
+                        "sprites/mouth/m4.png"
+                      ],
+                      [
+                        "sprites/mouth/m5.png"
+                      ],
+                      [
+                        "sprites/mouth/m6.png"
+                      ],
+                      [
+                        "sprites/mouth/m7.png"
+                      ]
+                    ]
+                  },
+                  "renderCommands": [
+                    {
+                      "type": "head"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Variant"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Eyes"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Eyebrows"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Blush"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Sweat"
+                    },
+                    {
+                      "type": "pose-part",
+                      "part": "Mouth"
+                    }
+                  ],
+                  "previewSize": [
+                    430,
+                    880
+                  ],
+                  "previewOffset": [
+                    275,
+                    80
+                  ],
+                  "size": [
+                    960,
+                    960
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
